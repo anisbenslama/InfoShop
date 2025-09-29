@@ -1,0 +1,30 @@
+[
+    {
+        "link": "http:\/\/localhost\/Infoshop\/post-type-elementor-hf-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:24+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Infoshop\/post-type-elementor_library-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:24+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Infoshop\/post-type-page-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:24+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Infoshop\/post-type-post-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:23+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Infoshop\/post-type-product-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:24+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Infoshop\/taxonomy-type-category-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:24+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Infoshop\/taxonomy-type-product_cat-sitemap-1.xml",
+        "updated": "2025-09-29T09:52:24+02:00"
+    }
+]
